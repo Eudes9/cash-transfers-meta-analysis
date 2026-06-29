@@ -1,0 +1,1036 @@
+conditionality,outcome_type,outcome_label,effect_size,se,se_source,n_treatment,n_control,transfer_amount_usd,transfer_amount_note,transfer_duration_months,recipient_gender,urban_rural,country,estimator,confidence,confidence_note,study_id,extraction_status,raw_response
+UCT,consumption,Household food consumption and non-food expenditures,0.107,NA,NA,NA,NA,62,Quarterly cash transfer,30,female,rural,Burkina Faso,ITT,medium,"Some key variables, such as sample sizes and standard errors, are not reported in the provided text.",akresh_2025,success,"```json
+{
+  ""conditionality"": ""UCT"",
+  ""outcome_type"": ""consumption"",
+  ""outcome_label"": ""Household food consumption and non-food expenditures"",
+  ""effect_size"": 0.107,
+  ""se"": null,
+  ""se_source"": null,
+  ""n_treatment"": null,
+  ""n_control"": null,
+  ""transfer_amount_usd"": 62,
+  ""transfer_amount_note"": ""Quarterly cash transfer"",
+  ""transfer_duration_months"": 30,
+  ""recipient_gender"": ""female"",
+  ""urban_rural"": ""rural"",
+  ""country"": ""Burkina Faso"",
+  ""estimator"": ""ITT"",
+  ""confidence"": ""medium"",
+  ""confidence_note"": ""Some key variables, such as sample sizes and standard errors, are not reported in the provided text.""
+}
+```"
+UCT,consumption,Electricity consumption,0,NA,NA,4100,NA,NA,similar monetary value,NA,unknown,urban,Kenya and Ghana,ITT,medium,"Some key variables are missing, such as transfer amount and standard error",berkouwer_2021,success,"```json
+{
+  ""conditionality"": ""UCT"",
+  ""outcome_type"": ""consumption"",
+  ""outcome_label"": ""Electricity consumption"",
+  ""effect_size"": 0.0,
+  ""se"": null,
+  ""se_source"": null,
+  ""n_treatment"": 4100,
+  ""n_control"": null,
+  ""transfer_amount_usd"": null,
+  ""transfer_amount_note"": ""similar monetary value"",
+  ""transfer_duration_months"": null,
+  ""recipient_gender"": ""unknown"",
+  ""urban_rural"": ""urban"",
+  ""country"": ""Kenya and Ghana"",
+  ""estimator"": ""ITT"",
+  ""confidence"": ""medium"",
+  ""confidence_note"": ""Some key variables are missing, such as transfer amount and standard error""
+}
+```"
+UCT,migration,male migration rate,0.034,NA,NA,2479,2391,12,"monthly transfer, approximately $12",24,female,rural,Zambia,ITT,medium,"some variables not reported, such as standard error",mueller_2019,success,"```json
+{
+  ""conditionality"": ""UCT"",
+  ""outcome_type"": ""migration"",
+  ""outcome_label"": ""male migration rate"",
+  ""effect_size"": 0.034,
+  ""se"": null,
+  ""se_source"": null,
+  ""n_treatment"": 2479,
+  ""n_control"": 2391,
+  ""transfer_amount_usd"": 12,
+  ""transfer_amount_note"": ""monthly transfer, approximately $12"",
+  ""transfer_duration_months"": 24,
+  ""recipient_gender"": ""female"",
+  ""urban_rural"": ""rural"",
+  ""country"": ""Zambia"",
+  ""estimator"": ""ITT"",
+  ""confidence"": ""medium"",
+  ""confidence_note"": ""some variables not reported, such as standard error""
+}
+```"
+UCT,other,Infant Mortality,-0.48,NA,NA,10500,NA,1000,"one-time transfer, equal to 75% of average annual household expenditure",1,both,rural,Kenya,ITT,medium,"Some variables not reported, such as standard error and number of control households",walker_2025,success,"```json
+{
+  ""conditionality"": ""UCT"",
+  ""outcome_type"": ""other"",
+  ""outcome_label"": ""Infant Mortality"",
+  ""effect_size"": -0.48,
+  ""se"": null,
+  ""se_source"": null,
+  ""n_treatment"": 10500,
+  ""n_control"": null,
+  ""transfer_amount_usd"": 1000.0,
+  ""transfer_amount_note"": ""one-time transfer, equal to 75% of average annual household expenditure"",
+  ""transfer_duration_months"": 1,
+  ""recipient_gender"": ""both"",
+  ""urban_rural"": ""rural"",
+  ""country"": ""Kenya"",
+  ""estimator"": ""ITT"",
+  ""confidence"": ""medium"",
+  ""confidence_note"": ""Some variables not reported, such as standard error and number of control households""
+}
+```"
+CCT,other,International Migration,0.038,NA,NA,NA,NA,320,up to,NA,unknown,unknown,Comoros,ITT,medium,"Some key variables are missing, such as standard error and sample sizes",gazeaud_2023,success,"```json
+{
+  ""conditionality"": ""CCT"",
+  ""outcome_type"": ""other"",
+  ""outcome_label"": ""International Migration"",
+  ""effect_size"": 0.038,
+  ""se"": null,
+  ""se_source"": null,
+  ""n_treatment"": null,
+  ""n_control"": null,
+  ""transfer_amount_usd"": 320.0,
+  ""transfer_amount_note"": ""up to"",
+  ""transfer_duration_months"": null,
+  ""recipient_gender"": ""unknown"",
+  ""urban_rural"": ""unknown"",
+  ""country"": ""Comoros"",
+  ""estimator"": ""ITT"",
+  ""confidence"": ""medium"",
+  ""confidence_note"": ""Some key variables are missing, such as standard error and sample sizes""
+}
+```"
+UCT,consumption,Food expenditure,0.08,NA,NA,754,754,15,Approximately $15 USD or $42 PPP,3,both,mixed,Ghana,ITT,medium,"Some variables not reported, such as standard error",karlan_2022,success,"```json
+{
+  ""conditionality"": ""UCT"",
+  ""outcome_type"": ""consumption"",
+  ""outcome_label"": ""Food expenditure"",
+  ""effect_size"": 0.08,
+  ""se"": null,
+  ""se_source"": null,
+  ""n_treatment"": 754,
+  ""n_control"": 754,
+  ""transfer_amount_usd"": 15.00,
+  ""transfer_amount_note"": ""Approximately $15 USD or $42 PPP"",
+  ""transfer_duration_months"": 3,
+  ""recipient_gender"": ""both"",
+  ""urban_rural"": ""mixed"",
+  ""country"": ""Ghana"",
+  ""estimator"": ""ITT"",
+  ""confidence"": ""medium"",
+  ""confidence_note"": ""Some variables not reported, such as standard error""
+}
+```"
+UCT,consumption,Annualized consumption expenditure,0.13,NA,NA,10500,NA,1000,One-time cash transfer,0,unknown,rural,Kenya,ITT,medium,"Some variables not reported, such as standard error and number of control households",miguel_2019,success,"```json
+{
+  ""conditionality"": ""UCT"",
+  ""outcome_type"": ""consumption"",
+  ""outcome_label"": ""Annualized consumption expenditure"",
+  ""effect_size"": 0.13,
+  ""se"": null,
+  ""se_source"": null,
+  ""n_treatment"": 10500,
+  ""n_control"": null,
+  ""transfer_amount_usd"": 1000,
+  ""transfer_amount_note"": ""One-time cash transfer"",
+  ""transfer_duration_months"": 0,
+  ""recipient_gender"": ""unknown"",
+  ""urban_rural"": ""rural"",
+  ""country"": ""Kenya"",
+  ""estimator"": ""ITT"",
+  ""confidence"": ""medium"",
+  ""confidence_note"": ""Some variables not reported, such as standard error and number of control households""
+}
+```"
+CCT,health,sick days per month,-0.76,NA,NA,40,40,NA,NA,31,unknown,rural,Tanzania,ITT,medium,"Some key variables, such as transfer amount and standard error, are not reported.",evans_2016,success,"```json
+{
+  ""conditionality"": ""CCT"",
+  ""outcome_type"": ""health"",
+  ""outcome_label"": ""sick days per month"",
+  ""effect_size"": -0.76,
+  ""se"": null,
+  ""se_source"": null,
+  ""n_treatment"": 40,
+  ""n_control"": 40,
+  ""transfer_amount_usd"": null,
+  ""transfer_amount_note"": null,
+  ""transfer_duration_months"": 31,
+  ""recipient_gender"": ""unknown"",
+  ""urban_rural"": ""rural"",
+  ""country"": ""Tanzania"",
+  ""estimator"": ""ITT"",
+  ""confidence"": ""medium"",
+  ""confidence_note"": ""Some key variables, such as transfer amount and standard error, are not reported.""
+}
+```"
+UCT,consumption,NA,NA,NA,NA,NA,NA,NA,NA,48,both,rural,Zambia,ITT,low,"Limited information available on key variables such as effect size, standard error, and sample sizes.",palermo_2016,success,"```json
+{
+  ""conditionality"": ""UCT"",
+  ""outcome_type"": ""consumption"",
+  ""outcome_label"": null,
+  ""effect_size"": null,
+  ""se"": null,
+  ""se_source"": null,
+  ""n_treatment"": null,
+  ""n_control"": null,
+  ""transfer_amount_usd"": null,
+  ""transfer_amount_note"": null,
+  ""transfer_duration_months"": 48,
+  ""recipient_gender"": ""both"",
+  ""urban_rural"": ""rural"",
+  ""country"": ""Zambia"",
+  ""estimator"": ""ITT"",
+  ""confidence"": ""low"",
+  ""confidence_note"": ""Limited information available on key variables such as effect size, standard error, and sample sizes.""
+}
+```"
+UCT,food_security,food security index,0.144,NA,NA,NA,NA,NA,NA,NA,unknown,rural,Uganda,ITT,medium,"Some key variables such as transfer amount, sample sizes, and standard errors are not reported.",stein_2022,success,"```json
+{
+  ""conditionality"": ""UCT"",
+  ""outcome_type"": ""food_security"",
+  ""outcome_label"": ""food security index"",
+  ""effect_size"": 0.144,
+  ""se"": null,
+  ""se_source"": null,
+  ""n_treatment"": null,
+  ""n_control"": null,
+  ""transfer_amount_usd"": null,
+  ""transfer_amount_note"": null,
+  ""transfer_duration_months"": null,
+  ""recipient_gender"": ""unknown"",
+  ""urban_rural"": ""rural"",
+  ""country"": ""Uganda"",
+  ""estimator"": ""ITT"",
+  ""confidence"": ""medium"",
+  ""confidence_note"": ""Some key variables such as transfer amount, sample sizes, and standard errors are not reported.""
+}
+```"
+CCT,other,partner characteristics,NA,NA,NA,NA,NA,NA,NA,NA,both,unknown,Kenya,unknown,low,Limited information available in the provided text,rosenberg_2014,success,"```json
+{
+  ""conditionality"": ""CCT"",
+  ""outcome_type"": ""other"",
+  ""outcome_label"": ""partner characteristics"",
+  ""effect_size"": null,
+  ""se"": null,
+  ""se_source"": null,
+  ""n_treatment"": null,
+  ""n_control"": null,
+  ""transfer_amount_usd"": null,
+  ""transfer_amount_note"": null,
+  ""transfer_duration_months"": null,
+  ""recipient_gender"": ""both"",
+  ""urban_rural"": ""unknown"",
+  ""country"": ""Kenya"",
+  ""estimator"": ""unknown"",
+  ""confidence"": ""low"",
+  ""confidence_note"": ""Limited information available in the provided text""
+}
+```"
+UCT,consumption,child nutrient intake,NA,NA,NA,856,856,17,monthly transfer amount,5,female,rural,Burkina Faso,unknown,medium,key variables such as effect size and standard error are not reported,puett_2018,success,"```json
+{
+  ""conditionality"": ""UCT"",
+  ""outcome_type"": ""consumption"",
+  ""outcome_label"": ""child nutrient intake"",
+  ""effect_size"": null,
+  ""se"": null,
+  ""se_source"": null,
+  ""n_treatment"": 856,
+  ""n_control"": 856,
+  ""transfer_amount_usd"": 17,
+  ""transfer_amount_note"": ""monthly transfer amount"",
+  ""transfer_duration_months"": 5,
+  ""recipient_gender"": ""female"",
+  ""urban_rural"": ""rural"",
+  ""country"": ""Burkina Faso"",
+  ""estimator"": ""unknown"",
+  ""confidence"": ""medium"",
+  ""confidence_note"": ""key variables such as effect size and standard error are not reported""
+}
+```"
+both,consumption,monthly consumption expenditure,NA,NA,NA,1750,874,4,"monthly, given directly to girls and their parents",24,female,rural,Malawi,ITT,medium,key variables such as effect size and standard error are not reported in the provided text,baird_2013,success,"```json
+{
+  ""conditionality"": ""both"",
+  ""outcome_type"": ""consumption"",
+  ""outcome_label"": ""monthly consumption expenditure"",
+  ""effect_size"": null,
+  ""se"": null,
+  ""se_source"": null,
+  ""n_treatment"": 1750,
+  ""n_control"": 874,
+  ""transfer_amount_usd"": 4,
+  ""transfer_amount_note"": ""monthly, given directly to girls and their parents"",
+  ""transfer_duration_months"": 24,
+  ""recipient_gender"": ""female"",
+  ""urban_rural"": ""rural"",
+  ""country"": ""Malawi"",
+  ""estimator"": ""ITT"",
+  ""confidence"": ""medium"",
+  ""confidence_note"": ""key variables such as effect size and standard error are not reported in the provided text""
+}
+```"
+CCT,consumption,food insecurity,NA,NA,NA,NA,NA,NA,NA,NA,unknown,unknown,Madagascar,unknown,low,Limited information available in the provided text,datta_2021,success,"```json
+{
+  ""conditionality"": ""CCT"",
+  ""outcome_type"": ""consumption"",
+  ""outcome_label"": ""food insecurity"",
+  ""effect_size"": null,
+  ""se"": null,
+  ""se_source"": null,
+  ""n_treatment"": null,
+  ""n_control"": null,
+  ""transfer_amount_usd"": null,
+  ""transfer_amount_note"": null,
+  ""transfer_duration_months"": null,
+  ""recipient_gender"": ""unknown"",
+  ""urban_rural"": ""unknown"",
+  ""country"": ""Madagascar"",
+  ""estimator"": ""unknown"",
+  ""confidence"": ""low"",
+  ""confidence_note"": ""Limited information available in the provided text""
+}
+```"
+CCT,other,Medication Possession Ratio (MPR) ≥95%,0.216,0.059,derived_from_ci,347,113,11,"approximately $11 USD, $66 maximum during the intervention period",6,unknown,mixed,Tanzania,ITT,high,"All key variables found, including effect size, standard error, and sample sizes.",mccoy_2017,success,"```json
+{
+  ""conditionality"": ""CCT"",
+  ""outcome_type"": ""other"",
+  ""outcome_label"": ""Medication Possession Ratio (MPR) ≥95%"",
+  ""effect_size"": 0.216,
+  ""se"": 0.059,
+  ""se_source"": ""derived_from_ci"",
+  ""n_treatment"": 347,
+  ""n_control"": 113,
+  ""transfer_amount_usd"": 11.0,
+  ""transfer_amount_note"": ""approximately $11 USD, $66 maximum during the intervention period"",
+  ""transfer_duration_months"": 6,
+  ""recipient_gender"": ""unknown"",
+  ""urban_rural"": ""mixed"",
+  ""country"": ""Tanzania"",
+  ""estimator"": ""ITT"",
+  ""confidence"": ""high"",
+  ""confidence_note"": ""All key variables found, including effect size, standard error, and sample sizes.""
+}
+```"
+UCT,consumption,wallet balance,93.51,NA,NA,NA,NA,30,NA,NA,both,urban,Kenya,ITT,medium,Limited information on sample size and standard error,mqamelo_2022,success,"```json
+{
+  ""conditionality"": ""UCT"",
+  ""outcome_type"": ""consumption"",
+  ""outcome_label"": ""wallet balance"",
+  ""effect_size"": 93.51,
+  ""se"": null,
+  ""se_source"": null,
+  ""n_treatment"": null,
+  ""n_control"": null,
+  ""transfer_amount_usd"": 30,
+  ""transfer_amount_note"": null,
+  ""transfer_duration_months"": null,
+  ""recipient_gender"": ""both"",
+  ""urban_rural"": ""urban"",
+  ""country"": ""Kenya"",
+  ""estimator"": ""ITT"",
+  ""confidence"": ""medium"",
+  ""confidence_note"": ""Limited information on sample size and standard error""
+}
+```"
+CCT,other,Timing of birth facility arrival,NA,NA,NA,281,281,11,"1000 KSH, approximately 11 USD",NA,female,urban,Kenya,unknown,low,Limited information on primary outcome and effect size,cohen_2017,success,"```json
+{
+  ""conditionality"": ""CCT"",
+  ""outcome_type"": ""other"",
+  ""outcome_label"": ""Timing of birth facility arrival"",
+  ""effect_size"": null,
+  ""se"": null,
+  ""se_source"": null,
+  ""n_treatment"": 281,
+  ""n_control"": 281,
+  ""transfer_amount_usd"": 11.00,
+  ""transfer_amount_note"": ""1000 KSH, approximately 11 USD"",
+  ""transfer_duration_months"": null,
+  ""recipient_gender"": ""female"",
+  ""urban_rural"": ""urban"",
+  ""country"": ""Kenya"",
+  ""estimator"": ""unknown"",
+  ""confidence"": ""low"",
+  ""confidence_note"": ""Limited information on primary outcome and effect size""
+}
+```"
+UCT,consumption,Diet diversity and food consumption scores,0.35,NA,NA,800,800,40,Monthly cash transfer for 6 months,6,unknown,urban,Democratic Republic of the Congo,ITT,medium,"Some variables not directly reported, such as standard error",grellety_2017,success,"```json
+{
+  ""conditionality"": ""UCT"",
+  ""outcome_type"": ""consumption"",
+  ""outcome_label"": ""Diet diversity and food consumption scores"",
+  ""effect_size"": 0.35,
+  ""se"": null,
+  ""se_source"": null,
+  ""n_treatment"": 800,
+  ""n_control"": 800,
+  ""transfer_amount_usd"": 40.0,
+  ""transfer_amount_note"": ""Monthly cash transfer for 6 months"",
+  ""transfer_duration_months"": 6,
+  ""recipient_gender"": ""unknown"",
+  ""urban_rural"": ""urban"",
+  ""country"": ""Democratic Republic of the Congo"",
+  ""estimator"": ""ITT"",
+  ""confidence"": ""medium"",
+  ""confidence_note"": ""Some variables not directly reported, such as standard error""
+}
+```"
+both,social_protection,birth registration and school attendance,NA,NA,NA,5331,NA,18,plus $4 per child up to a maximum of 3 children,18,unknown,rural,Zimbabwe,unknown,medium,"Key variables such as effect size and standard error are not reported, but other important details like sample size, transfer amount, and study design are available.",crea_2015,success,"```json
+{
+  ""conditionality"": ""both"",
+  ""outcome_type"": ""social_protection"",
+  ""outcome_label"": ""birth registration and school attendance"",
+  ""effect_size"": null,
+  ""se"": null,
+  ""se_source"": null,
+  ""n_treatment"": 5331,
+  ""n_control"": null,
+  ""transfer_amount_usd"": 18,
+  ""transfer_amount_note"": ""plus $4 per child up to a maximum of 3 children"",
+  ""transfer_duration_months"": 18,
+  ""recipient_gender"": ""unknown"",
+  ""urban_rural"": ""rural"",
+  ""country"": ""Zimbabwe"",
+  ""estimator"": ""unknown"",
+  ""confidence"": ""medium"",
+  ""confidence_note"": ""Key variables such as effect size and standard error are not reported, but other important details like sample size, transfer amount, and study design are available.""
+}
+```"
+UCT,food_security,Food security,0.06,0.02,reported,NA,NA,14,Five monthly cash transfers of roughly USD $14,5,unknown,rural,Togo,ITT,medium,"Some key variables, such as sample sizes, are not reported",aiken_2023,success,"```json
+{
+  ""conditionality"": ""UCT"",
+  ""outcome_type"": ""food_security"",
+  ""outcome_label"": ""Food security"",
+  ""effect_size"": 0.06,
+  ""se"": 0.02,
+  ""se_source"": ""reported"",
+  ""n_treatment"": null,
+  ""n_control"": null,
+  ""transfer_amount_usd"": 14.0,
+  ""transfer_amount_note"": ""Five monthly cash transfers of roughly USD $14"",
+  ""transfer_duration_months"": 5,
+  ""recipient_gender"": ""unknown"",
+  ""urban_rural"": ""rural"",
+  ""country"": ""Togo"",
+  ""estimator"": ""ITT"",
+  ""confidence"": ""medium"",
+  ""confidence_note"": ""Some key variables, such as sample sizes, are not reported""
+}
+```"
+UCT,other,psychological wellbeing,3.14,NA,NA,50,50,21,monthly cash transfer,3,female,unknown,South Africa,ITT,medium,"some key variables found, but standard error not reported",govindasamy_2025,success,"```json
+{
+  ""conditionality"": ""UCT"",
+  ""outcome_type"": ""other"",
+  ""outcome_label"": ""psychological wellbeing"",
+  ""effect_size"": 3.14,
+  ""se"": null,
+  ""se_source"": null,
+  ""n_treatment"": 50,
+  ""n_control"": 50,
+  ""transfer_amount_usd"": 21.0,
+  ""transfer_amount_note"": ""monthly cash transfer"",
+  ""transfer_duration_months"": 3,
+  ""recipient_gender"": ""female"",
+  ""urban_rural"": ""unknown"",
+  ""country"": ""South Africa"",
+  ""estimator"": ""ITT"",
+  ""confidence"": ""medium"",
+  ""confidence_note"": ""some key variables found, but standard error not reported""
+}
+```"
+CCT,consumption,Economic wellbeing,NA,NA,NA,NA,NA,NA,Conditional on attending at least 80% of school days,NA,female,mixed,South Africa,unknown,low,"Limited information available on key variables such as effect size, standard error, and sample size",kilburn_2018,success,"```json
+{
+  ""conditionality"": ""CCT"",
+  ""outcome_type"": ""consumption"",
+  ""outcome_label"": ""Economic wellbeing"",
+  ""effect_size"": null,
+  ""se"": null,
+  ""se_source"": null,
+  ""n_treatment"": null,
+  ""n_control"": null,
+  ""transfer_amount_usd"": null,
+  ""transfer_amount_note"": ""Conditional on attending at least 80% of school days"",
+  ""transfer_duration_months"": null,
+  ""recipient_gender"": ""female"",
+  ""urban_rural"": ""mixed"",
+  ""country"": ""South Africa"",
+  ""estimator"": ""unknown"",
+  ""confidence"": ""low"",
+  ""confidence_note"": ""Limited information available on key variables such as effect size, standard error, and sample size""
+}
+```"
+UCT,other,subjective well-being,0.25,NA,NA,NA,NA,21,equivalently valued to time-saving vouchers,1,female,urban,Kenya,unknown,medium,limited information on sample size and standard error,whillans_2022,success,"```json
+{
+  ""conditionality"": ""UCT"",
+  ""outcome_type"": ""other"",
+  ""outcome_label"": ""subjective well-being"",
+  ""effect_size"": 0.25,
+  ""se"": null,
+  ""se_source"": null,
+  ""n_treatment"": null,
+  ""n_control"": null,
+  ""transfer_amount_usd"": 21.0,
+  ""transfer_amount_note"": ""equivalently valued to time-saving vouchers"",
+  ""transfer_duration_months"": 1,
+  ""recipient_gender"": ""female"",
+  ""urban_rural"": ""urban"",
+  ""country"": ""Kenya"",
+  ""estimator"": ""unknown"",
+  ""confidence"": ""medium"",
+  ""confidence_note"": ""limited information on sample size and standard error""
+}
+```"
+UCT,income,Monthly cash earnings,28601,NA,NA,860,866,150,One-time grant,18,female,rural,Uganda,ITT,medium,"Some variables not reported, such as standard error",green_2016,success,"```json
+{
+  ""conditionality"": ""UCT"",
+  ""outcome_type"": ""income"",
+  ""outcome_label"": ""Monthly cash earnings"",
+  ""effect_size"": 28601,
+  ""se"": null,
+  ""se_source"": null,
+  ""n_treatment"": 860,
+  ""n_control"": 866,
+  ""transfer_amount_usd"": 150,
+  ""transfer_amount_note"": ""One-time grant"",
+  ""transfer_duration_months"": 18,
+  ""recipient_gender"": ""female"",
+  ""urban_rural"": ""rural"",
+  ""country"": ""Uganda"",
+  ""estimator"": ""ITT"",
+  ""confidence"": ""medium"",
+  ""confidence_note"": ""Some variables not reported, such as standard error""
+}
+```"
+CCT,other,Facility Delivery,0.099,0.033,derived_from_ci,263,254,114,Total compensation for completing all steps,NA,female,mixed,Nigeria,ITT,high,"All key variables found, including effect size, standard error, and sample sizes",liu_2019,success,"```json
+{
+  ""conditionality"": ""CCT"",
+  ""outcome_type"": ""other"",
+  ""outcome_label"": ""Facility Delivery"",
+  ""effect_size"": 0.099,
+  ""se"": 0.033,
+  ""se_source"": ""derived_from_ci"",
+  ""n_treatment"": 263,
+  ""n_control"": 254,
+  ""transfer_amount_usd"": 114.0,
+  ""transfer_amount_note"": ""Total compensation for completing all steps"",
+  ""transfer_duration_months"": null,
+  ""recipient_gender"": ""female"",
+  ""urban_rural"": ""mixed"",
+  ""country"": ""Nigeria"",
+  ""estimator"": ""ITT"",
+  ""confidence"": ""high"",
+  ""confidence_note"": ""All key variables found, including effect size, standard error, and sample sizes""
+}
+```"
+UCT,other,Incidence of Moderate Acute Malnutrition (MAM),2.07,NA,NA,1044,615,59,monthly cash transfer,5,unknown,rural,Niger,unknown,medium,"Some variables not reported, such as standard error",langendorf_2014,success,"```json
+{
+  ""conditionality"": ""UCT"",
+  ""outcome_type"": ""other"",
+  ""outcome_label"": ""Incidence of Moderate Acute Malnutrition (MAM)"",
+  ""effect_size"": 2.07,
+  ""se"": null,
+  ""se_source"": null,
+  ""n_treatment"": 1044,
+  ""n_control"": 615,
+  ""transfer_amount_usd"": 59.0,
+  ""transfer_amount_note"": ""monthly cash transfer"",
+  ""transfer_duration_months"": 5,
+  ""recipient_gender"": ""unknown"",
+  ""urban_rural"": ""rural"",
+  ""country"": ""Niger"",
+  ""estimator"": ""unknown"",
+  ""confidence"": ""medium"",
+  ""confidence_note"": ""Some variables not reported, such as standard error""
+}
+```"
+CCT,other,uptake of PMTCT services,0.18,0.135,derived_from_ci,NA,NA,5,increasing by $1 each visit,NA,female,urban,Democratic Republic of Congo,unknown,medium,"some key variables not reported, such as sample sizes for treatment and control groups",saleska_2021,success,"```json
+{
+  ""conditionality"": ""CCT"",
+  ""outcome_type"": ""other"",
+  ""outcome_label"": ""uptake of PMTCT services"",
+  ""effect_size"": 0.18,
+  ""se"": 0.135,
+  ""se_source"": ""derived_from_ci"",
+  ""n_treatment"": null,
+  ""n_control"": null,
+  ""transfer_amount_usd"": 5,
+  ""transfer_amount_note"": ""increasing by $1 each visit"",
+  ""transfer_duration_months"": null,
+  ""recipient_gender"": ""female"",
+  ""urban_rural"": ""urban"",
+  ""country"": ""Democratic Republic of Congo"",
+  ""estimator"": ""unknown"",
+  ""confidence"": ""medium"",
+  ""confidence_note"": ""some key variables not reported, such as sample sizes for treatment and control groups""
+}
+```"
+CCT,other,ANC attendance,0.31,0.13,derived_from_ci,2522,2922,4.5,per visit,NA,female,mixed,Kenya,ITT,medium,Limited data on some outcomes and technical issues with the electronic system,vanhyuse_2021,success,"```json
+{
+  ""conditionality"": ""CCT"",
+  ""outcome_type"": ""other"",
+  ""outcome_label"": ""ANC attendance"",
+  ""effect_size"": 0.31,
+  ""se"": 0.13,
+  ""se_source"": ""derived_from_ci"",
+  ""n_treatment"": 2522,
+  ""n_control"": 2922,
+  ""transfer_amount_usd"": 4.5,
+  ""transfer_amount_note"": ""per visit"",
+  ""transfer_duration_months"": null,
+  ""recipient_gender"": ""female"",
+  ""urban_rural"": ""mixed"",
+  ""country"": ""Kenya"",
+  ""estimator"": ""ITT"",
+  ""confidence"": ""medium"",
+  ""confidence_note"": ""Limited data on some outcomes and technical issues with the electronic system""
+}
+```"
+CCT,education,re-entry into school or vocational training,NA,NA,NA,270,NA,NA,"approximately $8.7 per month in Malawi's Social Cash Transfer Programme, but amount not specified for this study",12,female,mixed,Burkina Faso and Malawi,ITT,low,"Limited information available, as this is a study protocol and not a results paper",kabiru_2023,success,"```json
+{
+  ""conditionality"": ""CCT"",
+  ""outcome_type"": ""education"",
+  ""outcome_label"": ""re-entry into school or vocational training"",
+  ""effect_size"": null,
+  ""se"": null,
+  ""se_source"": null,
+  ""n_treatment"": 270,
+  ""n_control"": null,
+  ""transfer_amount_usd"": null,
+  ""transfer_amount_note"": ""approximately $8.7 per month in Malawi's Social Cash Transfer Programme, but amount not specified for this study"",
+  ""transfer_duration_months"": 12,
+  ""recipient_gender"": ""female"",
+  ""urban_rural"": ""mixed"",
+  ""country"": ""Burkina Faso and Malawi"",
+  ""estimator"": ""ITT"",
+  ""confidence"": ""low"",
+  ""confidence_note"": ""Limited information available, as this is a study protocol and not a results paper""
+}
+```"
+UCT,dietary_diversity,Dietary Diversity Score (DDS),0.17,0.03,derived_from_ci,602,583,17,monthly allowance,5,female,rural,Burkina Faso,ITT,high,all key variables found,houngbe_2019,success,"```json
+{
+  ""conditionality"": ""UCT"",
+  ""outcome_type"": ""dietary_diversity"",
+  ""outcome_label"": ""Dietary Diversity Score (DDS)"",
+  ""effect_size"": 0.17,
+  ""se"": 0.03,
+  ""se_source"": ""derived_from_ci"",
+  ""n_treatment"": 602,
+  ""n_control"": 583,
+  ""transfer_amount_usd"": 17.0,
+  ""transfer_amount_note"": ""monthly allowance"",
+  ""transfer_duration_months"": 5,
+  ""recipient_gender"": ""female"",
+  ""urban_rural"": ""rural"",
+  ""country"": ""Burkina Faso"",
+  ""estimator"": ""ITT"",
+  ""confidence"": ""high"",
+  ""confidence_note"": ""all key variables found""
+}
+```"
+UCT,consumption,Household food insecurity,-0.107,0.039,derived_from_ci,1035,996,8.4,monthly,24,female,rural,Togo,DD,high,All key variables found,justine_2020,success,"```json
+{
+  ""conditionality"": ""UCT"",
+  ""outcome_type"": ""consumption"",
+  ""outcome_label"": ""Household food insecurity"",
+  ""effect_size"": -0.107,
+  ""se"": 0.039,
+  ""se_source"": ""derived_from_ci"",
+  ""n_treatment"": 1035,
+  ""n_control"": 996,
+  ""transfer_amount_usd"": 8.40,
+  ""transfer_amount_note"": ""monthly"",
+  ""transfer_duration_months"": 24,
+  ""recipient_gender"": ""female"",
+  ""urban_rural"": ""rural"",
+  ""country"": ""Togo"",
+  ""estimator"": ""DD"",
+  ""confidence"": ""high"",
+  ""confidence_note"": ""All key variables found""
+}
+```"
+CCT,other,Child cognitive development,0.18,0.053,derived_from_ci,200,193,NA,NA,NA,female,rural,Tanzania,ITT,medium,"Some key variables, such as transfer amount and duration, are not reported.",sudfeld_2021,success,"```json
+{
+  ""conditionality"": ""CCT"",
+  ""outcome_type"": ""other"",
+  ""outcome_label"": ""Child cognitive development"",
+  ""effect_size"": 0.18,
+  ""se"": 0.053,
+  ""se_source"": ""derived_from_ci"",
+  ""n_treatment"": 200,
+  ""n_control"": 193,
+  ""transfer_amount_usd"": null,
+  ""transfer_amount_note"": null,
+  ""transfer_duration_months"": null,
+  ""recipient_gender"": ""female"",
+  ""urban_rural"": ""rural"",
+  ""country"": ""Tanzania"",
+  ""estimator"": ""ITT"",
+  ""confidence"": ""medium"",
+  ""confidence_note"": ""Some key variables, such as transfer amount and duration, are not reported.""
+}
+```"
+UCT,consumption,per-capita household consumption,NA,NA,NA,96,89,NA,unconditional cash transfers for 6 months,6,both,rural,Uganda,ITT,low,"Limited information available, effect size and standard error not reported",kipchumba_2024,success,"```json
+{
+  ""conditionality"": ""UCT"",
+  ""outcome_type"": ""consumption"",
+  ""outcome_label"": ""per-capita household consumption"",
+  ""effect_size"": null,
+  ""se"": null,
+  ""se_source"": null,
+  ""n_treatment"": 96,
+  ""n_control"": 89,
+  ""transfer_amount_usd"": null,
+  ""transfer_amount_note"": ""unconditional cash transfers for 6 months"",
+  ""transfer_duration_months"": 6,
+  ""recipient_gender"": ""both"",
+  ""urban_rural"": ""rural"",
+  ""country"": ""Uganda"",
+  ""estimator"": ""ITT"",
+  ""confidence"": ""low"",
+  ""confidence_note"": ""Limited information available, effect size and standard error not reported""
+}
+```"
+unclear,consumption,Household economic stability,0.082,NA,NA,NA,NA,NA,Livestock (pigs) transfer,18,female,rural,Democratic Republic of Congo,unknown,medium,Limited information on sample size and standard errors,glass_2017,success,"```json
+{
+  ""conditionality"": ""unclear"",
+  ""outcome_type"": ""consumption"",
+  ""outcome_label"": ""Household economic stability"",
+  ""effect_size"": 0.082,
+  ""se"": null,
+  ""se_source"": null,
+  ""n_treatment"": null,
+  ""n_control"": null,
+  ""transfer_amount_usd"": null,
+  ""transfer_amount_note"": ""Livestock (pigs) transfer"",
+  ""transfer_duration_months"": 18,
+  ""recipient_gender"": ""female"",
+  ""urban_rural"": ""rural"",
+  ""country"": ""Democratic Republic of Congo"",
+  ""estimator"": ""unknown"",
+  ""confidence"": ""medium"",
+  ""confidence_note"": ""Limited information on sample size and standard errors""
+}
+```"
+unclear,other,reduced sexual activity,-0.1167,0.0749,derived_from_ci,NA,NA,NA,NA,NA,both,unknown,Zimbabwe,unknown,medium,Limited information on key variables such as transfer amount and sample sizes,schaefer_2020,success,"```json
+{
+  ""conditionality"": ""unclear"",
+  ""outcome_type"": ""other"",
+  ""outcome_label"": ""reduced sexual activity"",
+  ""effect_size"": -0.1167,
+  ""se"": 0.0749,
+  ""se_source"": ""derived_from_ci"",
+  ""n_treatment"": null,
+  ""n_control"": null,
+  ""transfer_amount_usd"": null,
+  ""transfer_amount_note"": null,
+  ""transfer_duration_months"": null,
+  ""recipient_gender"": ""both"",
+  ""urban_rural"": ""unknown"",
+  ""country"": ""Zimbabwe"",
+  ""estimator"": ""unknown"",
+  ""confidence"": ""medium"",
+  ""confidence_note"": ""Limited information on key variables such as transfer amount and sample sizes""
+}
+```"
+UCT,other,Sexual debut among young people,-0.31,NA,NA,NA,NA,20,"per month, paid bi-monthly",NA,both,unknown,Kenya,ITT,medium,"Some key variables, such as standard error and sample sizes, are not reported.",handa_2014,success,"```json
+{
+  ""conditionality"": ""UCT"",
+  ""outcome_type"": ""other"",
+  ""outcome_label"": ""Sexual debut among young people"",
+  ""effect_size"": -0.31,
+  ""se"": null,
+  ""se_source"": null,
+  ""n_treatment"": null,
+  ""n_control"": null,
+  ""transfer_amount_usd"": 20,
+  ""transfer_amount_note"": ""per month, paid bi-monthly"",
+  ""transfer_duration_months"": null,
+  ""recipient_gender"": ""both"",
+  ""urban_rural"": ""unknown"",
+  ""country"": ""Kenya"",
+  ""estimator"": ""ITT"",
+  ""confidence"": ""medium"",
+  ""confidence_note"": ""Some key variables, such as standard error and sample sizes, are not reported.""
+}
+```"
+CCT,multidimensional poverty,Multidimensional Deprivation Index,NA,NA,NA,NA,NA,NA,Conditional on school attendance,NA,female,rural,South Africa,unknown,low,"Limited information available on key variables such as effect size, standard error, and sample sizes.",kilburn_2020,success,"```json
+{
+  ""conditionality"": ""CCT"",
+  ""outcome_type"": ""multidimensional poverty"",
+  ""outcome_label"": ""Multidimensional Deprivation Index"",
+  ""effect_size"": null,
+  ""se"": null,
+  ""se_source"": null,
+  ""n_treatment"": null,
+  ""n_control"": null,
+  ""transfer_amount_usd"": null,
+  ""transfer_amount_note"": ""Conditional on school attendance"",
+  ""transfer_duration_months"": null,
+  ""recipient_gender"": ""female"",
+  ""urban_rural"": ""rural"",
+  ""country"": ""South Africa"",
+  ""estimator"": ""unknown"",
+  ""confidence"": ""low"",
+  ""confidence_note"": ""Limited information available on key variables such as effect size, standard error, and sample sizes.""
+}
+```"
+NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,low,No relevant data found in the provided text.,rosas_2017,success,"```
+{
+  ""conditionality"": null,
+  ""outcome_type"": null,
+  ""outcome_label"": null,
+  ""effect_size"": null,
+  ""se"": null,
+  ""se_source"": null,
+  ""n_treatment"": null,
+  ""n_control"": null,
+  ""transfer_amount_usd"": null,
+  ""transfer_amount_note"": null,
+  ""transfer_duration_months"": null,
+  ""recipient_gender"": null,
+  ""urban_rural"": null,
+  ""country"": null,
+  ""estimator"": null,
+  ""confidence"": ""low"",
+  ""confidence_note"": ""No relevant data found in the provided text.""
+}
+```"
+UCT,consumption,Household food insecurity,-0.107,0.033,derived_from_ci,1035,996,8.4,monthly,24,female,rural,Togo,ITT,high,All key variables found,briaux_2020,success,"```json
+{
+  ""conditionality"": ""UCT"",
+  ""outcome_type"": ""consumption"",
+  ""outcome_label"": ""Household food insecurity"",
+  ""effect_size"": -0.107,
+  ""se"": 0.033,
+  ""se_source"": ""derived_from_ci"",
+  ""n_treatment"": 1035,
+  ""n_control"": 996,
+  ""transfer_amount_usd"": 8.40,
+  ""transfer_amount_note"": ""monthly"",
+  ""transfer_duration_months"": 24,
+  ""recipient_gender"": ""female"",
+  ""urban_rural"": ""rural"",
+  ""country"": ""Togo"",
+  ""estimator"": ""ITT"",
+  ""confidence"": ""high"",
+  ""confidence_note"": ""All key variables found""
+}
+```"
+CCT,education,school enrollment and grade attainment,0.21,0.06,reported,745,373,NA,not reported,24,female,mixed,Kenya,ITT,medium,"some key variables not reported, such as transfer amount",kangwana_2022,success,"```json
+{
+  ""conditionality"": ""CCT"",
+  ""outcome_type"": ""education"",
+  ""outcome_label"": ""school enrollment and grade attainment"",
+  ""effect_size"": 0.21,
+  ""se"": 0.06,
+  ""se_source"": ""reported"",
+  ""n_treatment"": 745,
+  ""n_control"": 373,
+  ""transfer_amount_usd"": null,
+  ""transfer_amount_note"": ""not reported"",
+  ""transfer_duration_months"": 24,
+  ""recipient_gender"": ""female"",
+  ""urban_rural"": ""mixed"",
+  ""country"": ""Kenya"",
+  ""estimator"": ""ITT"",
+  ""confidence"": ""medium"",
+  ""confidence_note"": ""some key variables not reported, such as transfer amount""
+}
+```"
+unclear,other,backway migration rate,NA,NA,NA,2881,760,NA,NA,NA,male,unknown,The Gambia,unknown,low,Limited information on key variables such as effect size and standard error,bah_2023,success,"```json
+{
+  ""conditionality"": ""unclear"",
+  ""outcome_type"": ""other"",
+  ""outcome_label"": ""backway migration rate"",
+  ""effect_size"": null,
+  ""se"": null,
+  ""se_source"": null,
+  ""n_treatment"": 2881,
+  ""n_control"": 760,
+  ""transfer_amount_usd"": null,
+  ""transfer_amount_note"": null,
+  ""transfer_duration_months"": null,
+  ""recipient_gender"": ""male"",
+  ""urban_rural"": ""unknown"",
+  ""country"": ""The Gambia"",
+  ""estimator"": ""unknown"",
+  ""confidence"": ""low"",
+  ""confidence_note"": ""Limited information on key variables such as effect size and standard error""
+}
+```"
+unknown,other,mental health scores,NA,NA,NA,NA,NA,NA,NA,NA,female,urban,Kenya,unknown,low,"The study does not report on cash transfer programs, but rather a person-centered mobile phone-based intervention for post-abortion care. Key variables such as effect size, standard error, and sample sizes for treatment and control groups are not reported.",sudhinaraset_2022,success,"```json
+{
+  ""conditionality"": ""unknown"",
+  ""outcome_type"": ""other"",
+  ""outcome_label"": ""mental health scores"",
+  ""effect_size"": null,
+  ""se"": null,
+  ""se_source"": null,
+  ""n_treatment"": null,
+  ""n_control"": null,
+  ""transfer_amount_usd"": null,
+  ""transfer_amount_note"": null,
+  ""transfer_duration_months"": null,
+  ""recipient_gender"": ""female"",
+  ""urban_rural"": ""urban"",
+  ""country"": ""Kenya"",
+  ""estimator"": ""unknown"",
+  ""confidence"": ""low"",
+  ""confidence_note"": ""The study does not report on cash transfer programs, but rather a person-centered mobile phone-based intervention for post-abortion care. Key variables such as effect size, standard error, and sample sizes for treatment and control groups are not reported.""
+}
+```"
+NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,premand_2023,unreadable_pdf,NA
+NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,dietrich_2019,unreadable_pdf,NA
+NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,gr_2019,unreadable_pdf,NA
+NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,lawlor_2016,unreadable_pdf,NA
+NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,rosenberg_2023,unreadable_pdf,NA
+NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,walque_2014,unreadable_pdf,NA
+NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,okeke_2020,unreadable_pdf,NA
+unclear,food_security,Food Security,NA,NA,NA,NA,NA,NA,NA,NA,unknown,unknown,Lesotho,unknown,low,Limited information available in the provided text,carraro_2023,success,"```json
+{
+  ""conditionality"": ""unclear"",
+  ""outcome_type"": ""food_security"",
+  ""outcome_label"": ""Food Security"",
+  ""effect_size"": null,
+  ""se"": null,
+  ""se_source"": null,
+  ""n_treatment"": null,
+  ""n_control"": null,
+  ""transfer_amount_usd"": null,
+  ""transfer_amount_note"": null,
+  ""transfer_duration_months"": null,
+  ""recipient_gender"": ""unknown"",
+  ""urban_rural"": ""unknown"",
+  ""country"": ""Lesotho"",
+  ""estimator"": ""unknown"",
+  ""confidence"": ""low"",
+  ""confidence_note"": ""Limited information available in the provided text""
+}
+```"
+NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,sessou_2022,unreadable_pdf,NA
+NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,ranganathan_2022,unreadable_pdf,NA
+NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,packel_2012,unreadable_pdf,NA
+UCT,income,Microenterprise growth,NA,NA,NA,NA,NA,NA,NA,NA,female,unknown,Ghana,unknown,low,Limited information available in the provided text,fafchamps_2011,success,"{
+  ""conditionality"": ""UCT"",
+  ""outcome_type"": ""income"",
+  ""outcome_label"": ""Microenterprise growth"",
+  ""effect_size"": null,
+  ""se"": null,
+  ""se_source"": null,
+  ""n_treatment"": null,
+  ""n_control"": null,
+  ""transfer_amount_usd"": null,
+  ""transfer_amount_note"": null,
+  ""transfer_duration_months"": null,
+  ""recipient_gender"": ""female"",
+  ""urban_rural"": ""unknown"",
+  ""country"": ""Ghana"",
+  ""estimator"": ""unknown"",
+  ""confidence"": ""low"",
+  ""confidence_note"": ""Limited information available in the provided text""
+}"
+NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,chitle_2024,unreadable_pdf,NA
+NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,natali_2018,unreadable_pdf,NA
+unclear,other,mobile money usage,NA,NA,NA,NA,NA,NA,NA,NA,unknown,mixed,Ghana,unknown,low,"Limited information available, no specific data on effect size, standard error, or sample sizes",apiors_2022,success,"```
+{
+  ""conditionality"": ""unclear"",
+  ""outcome_type"": ""other"",
+  ""outcome_label"": ""mobile money usage"",
+  ""effect_size"": null,
+  ""se"": null,
+  ""se_source"": null,
+  ""n_treatment"": null,
+  ""n_control"": null,
+  ""transfer_amount_usd"": null,
+  ""transfer_amount_note"": null,
+  ""transfer_duration_months"": null,
+  ""recipient_gender"": ""unknown"",
+  ""urban_rural"": ""mixed"",
+  ""country"": ""Ghana"",
+  ""estimator"": ""unknown"",
+  ""confidence"": ""low"",
+  ""confidence_note"": ""Limited information available, no specific data on effect size, standard error, or sample sizes""
+}
+```"
+UCT,other,Treatment success rate,0.056,0.033,derived_from_ci,2107,1984,15,monthly voucher,NA,unknown,unknown,South Africa,ITT,medium,"Some variables not reported, such as transfer duration and recipient gender",lutge_2013,success,"```
+{
+  ""conditionality"": ""UCT"",
+  ""outcome_type"": ""other"",
+  ""outcome_label"": ""Treatment success rate"",
+  ""effect_size"": 0.056,
+  ""se"": 0.033,
+  ""se_source"": ""derived_from_ci"",
+  ""n_treatment"": 2107,
+  ""n_control"": 1984,
+  ""transfer_amount_usd"": 15.0,
+  ""transfer_amount_note"": ""monthly voucher"",
+  ""transfer_duration_months"": null,
+  ""recipient_gender"": ""unknown"",
+  ""urban_rural"": ""unknown"",
+  ""country"": ""South Africa"",
+  ""estimator"": ""ITT"",
+  ""confidence"": ""medium"",
+  ""confidence_note"": ""Some variables not reported, such as transfer duration and recipient gender""
+}
+```"
+NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,Ethiopia,NA,low,Not enough information provided in the given text to extract key variables.,blattman_2016,success,"{
+  ""conditionality"": null,
+  ""outcome_type"": null,
+  ""outcome_label"": null,
+  ""effect_size"": null,
+  ""se"": null,
+  ""se_source"": null,
+  ""n_treatment"": null,
+  ""n_control"": null,
+  ""transfer_amount_usd"": null,
+  ""transfer_amount_note"": null,
+  ""transfer_duration_months"": null,
+  ""recipient_gender"": null,
+  ""urban_rural"": null,
+  ""country"": ""Ethiopia"",
+  ""estimator"": null,
+  ""confidence"": ""low"",
+  ""confidence_note"": ""Not enough information provided in the given text to extract key variables.""
+}"
+unclear,other,Proportion of maternal clients attending postnatal care within 48h of delivery,0.154,0.0375,derived_from_ci,103,104,2,per maternal client that attended postnatal care within 48h of delivery,NA,female,unknown,Nigeria,ITT,medium,Some variables such as urban/rural and transfer duration are not reported,chukwuma_2019,success,"```
+{
+  ""conditionality"": ""unclear"",
+  ""outcome_type"": ""other"",
+  ""outcome_label"": ""Proportion of maternal clients attending postnatal care within 48h of delivery"",
+  ""effect_size"": 0.154,
+  ""se"": 0.0375,
+  ""se_source"": ""derived_from_ci"",
+  ""n_treatment"": 103,
+  ""n_control"": 104,
+  ""transfer_amount_usd"": 2.00,
+  ""transfer_amount_note"": ""per maternal client that attended postnatal care within 48h of delivery"",
+  ""transfer_duration_months"": null,
+  ""recipient_gender"": ""female"",
+  ""urban_rural"": ""unknown"",
+  ""country"": ""Nigeria"",
+  ""estimator"": ""ITT"",
+  ""confidence"": ""medium"",
+  ""confidence_note"": ""Some variables such as urban/rural and transfer duration are not reported""
+}
+```"
+NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,low,No relevant data found in the provided text.,carneiro_2016,success,"{
+  ""conditionality"": null,
+  ""outcome_type"": null,
+  ""outcome_label"": null,
+  ""effect_size"": null,
+  ""se"": null,
+  ""se_source"": null,
+  ""n_treatment"": null,
+  ""n_control"": null,
+  ""transfer_amount_usd"": null,
+  ""transfer_amount_note"": null,
+  ""transfer_duration_months"": null,
+  ""recipient_gender"": null,
+  ""urban_rural"": null,
+  ""country"": null,
+  ""estimator"": null,
+  ""confidence"": ""low"",
+  ""confidence_note"": ""No relevant data found in the provided text.""
+}"

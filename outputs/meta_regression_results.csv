@@ -1,0 +1,5 @@
+model,n_studies,pooled_effect,se,p_value,I2,cct_moderator_coef,cct_moderator_p
+Overall,17,0.05,0.05,0.325,87.8,NA,NA
+CCT only,10,0.107,0.039,0.007,82.3,NA,NA
+UCT only,7,0.054,0.055,0.33,92.6,NA,NA
+CCT vs UCT,17,NA,NA,0.372,NA,0.058,0.372
